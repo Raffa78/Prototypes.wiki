@@ -1,6 +1,6 @@
 Cose da fare>
 
-- abbassare velocita' e aumentare accelerazione players
+- lava on the floor?
 - diminuire di un botto lo sprint
 - punch fx
 
